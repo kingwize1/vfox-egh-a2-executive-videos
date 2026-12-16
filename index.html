@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VFOX Island Trust | CoachG&amp;Co. — EGH A² Executive Video Series</title>
+  <style>
+    :root {
+      --bg: #050c0f;
+      --emerald: #34d399;
+      --gold-bright: #f0d384;
+      --ivory: #f8f7f2;
+      --muted: #9eb2ae;
+      --border: rgba(255, 255, 255, 0.11);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 80% 0%, rgba(30, 111, 92, 0.22), transparent 50%),
+                  radial-gradient(circle at 10% 90%, rgba(214, 178, 94, 0.12), transparent 45%),
+                  var(--bg);
+      color: var(--ivory);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+    header {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 36px 32px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .kicker {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: clamp(28px, 3.2vw, 44px);
+    }
+    .sub { color: var(--muted); font-size: 16px; margin-top: 6px; }
+    .brand-badge {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(214, 178, 94, 0.42);
+      background: rgba(214, 178, 94, 0.1);
+      color: var(--gold-bright);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+    }
+    main { max-width: 1360px; margin: 0 auto; padding: 34px 32px 64px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 28px; }
+    .card {
+      background: linear-gradient(160deg, rgba(16, 33, 39, 0.92), rgba(7, 16, 20, 0.96));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .video-wrap { aspect-ratio: 16 / 9; background: #030709; }
+    video { width: 100%; height: 100%; display: block; object-fit: cover; }
+    .body { padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+    .tag-row { display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--gold-bright); }
+    .card h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 28px; }
+    .desc { color: #c2d3cf; font-size: 15px; flex: 1; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      padding: 5px 10px; border-radius: 999px;
+      background: rgba(52, 211, 153, 0.12); border: 1px solid rgba(52, 211, 153, 0.3); color: #6ee7b7;
+    }
+    .actions { display: flex; gap: 10px; margin-top: 8px; }
+    .btn {
+      flex: 1; text-align: center; text-decoration: none; padding: 12px 14px; border-radius: 12px;
+      font-size: 13px; font-weight: 700; transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); filter: brightness(1.08); }
+    .btn-primary { background: linear-gradient(135deg, #1c594b, #2c7c69); color: #fff; border: 1px solid rgba(52, 211, 153, 0.45); }
+    .btn-gold { background: rgba(214, 178, 94, 0.14); color: var(--gold-bright); border: 1px solid rgba(214, 178, 94, 0.45); }
+    .rel-link { font-size: 12px; color: var(--muted); text-align: right; }
+    .rel-link a { color: var(--gold-bright); text-decoration: none; }
+    footer {
+      max-width: 1360px; margin: 0 auto; padding: 24px 32px 48px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; color: var(--muted); font-size: 14px;
+    }
+    footer a { color: var(--gold-bright); text-decoration: none; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="kicker">VFOX ISLAND TRUST &nbsp;|&nbsp; CoachG&amp;Co.</div>
+      <h1>Enterprise Grade Humanoid, Agentic Army (EGH A²)</h1>
+      <p class="sub">Fortune 100 Executive Video Trilogy · 1080p 30fps · British Executive Narration · -14 LUFS</p>
+    </div>
+    <div class="brand-badge">3 STANDALONE EXECUTIVE PREVIEWS</div>
+  </header>
+  <main>
+    <div class="grid">
+      
+      <article class="card">
+        <div class="video-wrap">
+          <video controls playsinline preload="metadata" poster="posters/01-outcome-pricing-poster.jpg">
+            <source src="https://github.com/kingwize1/vfox-egh-a2-executive-videos/releases/download/01-outcome-pricing/VFOX-EGH-A2-01-Outcome-Pricing-1080p.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="body">
+          <div class="tag-row">
+            <span>01 / OUTCOME PRICING</span>
+            <span>1:08 · 23.8 MB</span>
+          </div>
+          <h2>What Are You Paying For?</h2>
+          <p class="desc">Contrasts legacy seat-based software against a proposed outcome-priced pilot powered by EGH A² PRIME & APEX Orchestrators, the 6-stage verified pipeline (Find → Screen → Dedupe → Validate → Stage & Send → Report), and Sovereign Veritas validation.</p>
+          <div class="meta"><span class="pill">One Workflow</span><span class="pill">One Verified Outcome</span><span class="pill">Outcome-Priced Pilot</span></div>
+          <div class="actions">
+            <a class="btn btn-primary" href="01-outcome-pricing/">Open Fullscreen Preview</a>
+            <a class="btn btn-gold" href="https://github.com/kingwize1/vfox-egh-a2-executive-videos/releases/download/01-outcome-pricing/VFOX-EGH-A2-01-Outcome-Pricing-1080p.mp4" download="VFOX-EGH-A2-01-Outcome-Pricing-1080p.mp4" target="_blank" rel="noopener">Download MP4</a>
+          </div>
+          <div class="rel-link">Release Link: <a href="https://github.com/kingwize1/vfox-egh-a2-executive-videos/releases/tag/01-outcome-pricing" target="_blank" rel="noopener">01-outcome-pricing</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="video-wrap">
+          <video controls playsinline preload="metadata" poster="posters/02-human-control-poster.jpg">
+            <source src="https://github.com/kingwize1/vfox-egh-a2-executive-videos/releases/download/02-human-control/VFOX-EGH-A2-02-Human-Control-1080p.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="body">
+          <div class="tag-row">
+            <span>02 / HUMAN CONTROL</span>
+            <span>1:13 · 26.5 MB</span>
+          </div>
+          <h2>Keep Control As You Automate.</h2>
+          <p class="desc">Demonstrates policy-bound automation with Sovereign Veritas Loop + HITM exception routing, Threat ISR screening, pre-launch flow rehearsal, and action-log verification before scaling.</p>
+          <div class="meta"><span class="pill">Policy-Bound Agents</span><span class="pill">HITM Exceptions</span><span class="pill">Full Action Logs</span></div>
+          <div class="actions">
+            <a class="btn btn-primary" href="02-human-control/">Open Fullscreen Preview</a>
+            <a class="btn btn-gold" href="https://github.com/kingwize1/vfox-egh-a2-executive-videos/releases/download/02-human-control/VFOX-EGH-A2-02-Human-Control-1080p.mp4" download="VFOX-EGH-A2-02-Human-Control-1080p.mp4" target="_blank" rel="noopener">Download MP4</a>
+          </div>
+          <div class="rel-link">Release Link: <a href="https://github.com/kingwize1/vfox-egh-a2-executive-videos/releases/tag/02-human-control" target="_blank" rel="noopener">02-human-control</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="video-wrap">
+          <video controls playsinline preload="metadata" poster="posters/03-customer-continuity-poster.jpg">
+            <source src="https://github.com/kingwize1/vfox-egh-a2-executive-videos/releases/download/03-customer-continuity/VFOX-EGH-A2-03-Customer-Continuity-1080p.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="body">
+          <div class="tag-row">
+            <span>03 / CUSTOMER CONTINUITY</span>
+            <span>1:11 · 25.8 MB</span>
+          </div>
+          <h2>Stop Making Customers Start Over.</h2>
+          <p class="desc">Showcases seamless channel continuity pairing <750ms OLIVIA Voice AI with PRIME Orchestration and Sovereign Veritas scoped access rules over the existing case record.</p>
+          <div class="meta"><span class="pill">OLIVIA Voice <750ms</span><span class="pill">Phone → Web Chat</span><span class="pill">Scoped Context Only</span></div>
+          <div class="actions">
+            <a class="btn btn-primary" href="03-customer-continuity/">Open Fullscreen Preview</a>
+            <a class="btn btn-gold" href="https://github.com/kingwize1/vfox-egh-a2-executive-videos/releases/download/03-customer-continuity/VFOX-EGH-A2-03-Customer-Continuity-1080p.mp4" download="VFOX-EGH-A2-03-Customer-Continuity-1080p.mp4" target="_blank" rel="noopener">Download MP4</a>
+          </div>
+          <div class="rel-link">Release Link: <a href="https://github.com/kingwize1/vfox-egh-a2-executive-videos/releases/tag/03-customer-continuity" target="_blank" rel="noopener">03-customer-continuity</a></div>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <div>Next Step: Request a 15-minute pilot briefing — <a href="mailto:coachg@vfoxisland.com">coachg@vfoxisland.com</a></div>
+    <div>Chintana Ketsongkhram · Coach G Wheeler &amp; The Team · VFOX Island Trust | CoachG&amp;Co.</div>
+  </footer>
+</body>
+</html>
