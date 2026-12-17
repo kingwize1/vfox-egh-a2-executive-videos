@@ -1,6 +1,6 @@
 # VFOX Island Trust | CoachG&Co. — EGH A² Executive Video Trilogy
 
-Three standalone Fortune 100 executive briefing videos built for **Enterprise Grade Humanoid, Agentic Army (EGH A²)**, narrated in a professional British female executive voice (`en-GB-SoniaNeural`) and mastered at `1920x1080 30fps H.264` / `-14 LUFS` stereo.
+Three standalone Fortune 100 executive briefing videos built for **Enterprise Grade Humanoid, Agentic Army (EGH A²)**, narrated using the exact zero-shot cloned executive reference voice and mastered at `1920x1080 30fps H.264` / `-14 LUFS` stereo.
 
 ## Separate Executive Preview & GitHub Release Links
 
